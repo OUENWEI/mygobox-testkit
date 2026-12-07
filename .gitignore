@@ -1,0 +1,9 @@
+.gocache/
+.gomodcache/
+benchmark/.gocache/
+benchmark/compare/.gocache/
+benchmark/compare/.gomodcache/
+benchmark/compare/bin/
+benchmark/compare/buildlogs/
+benchmark/compare/__pycache__/
+benchmark/compare/src/

@@ -1,0 +1,7 @@
+FROM sandbox-compare:local
+COPY bin/go-judge-patched /usr/local/bin/go-judge-patched
+COPY harness/go_judge_env.py /harness/go_judge_env.py
+COPY harness/run_go_judge.sh /harness/run_go_judge.sh
+RUN chmod 755 /usr/local/bin/go-judge-patched /harness/run_go_judge.sh
+WORKDIR /harness
+ENTRYPOINT ["/bin/bash", "-lc"]

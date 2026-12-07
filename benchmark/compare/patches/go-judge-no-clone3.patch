@@ -1,0 +1,12 @@
+--- a/env/env_linux.go
++++ b/env/env_linux.go
+@@ -228,6 +228,9 @@
+ 	seccomp []syscall.SockFilter,
+ 	logger *zap.Logger,
+ ) pool.EnvBuilder {
++	// Local benchmark build: this host rejects clone3(CLONE_INTO_CGROUP)
++	// with EAGAIN. Force the stock fallback path instead.
++	return nil
+ 	major, minor := kernelVersion()
+ 	if cgb == nil || cgroupType != cgroup.TypeV2 || !kernelVersionAtLeast(major, minor, 6, 9) {
+ 		return nil

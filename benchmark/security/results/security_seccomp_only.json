@@ -1,0 +1,46 @@
+{
+  "mode": "seccomp-only",
+  "outer": {
+    "max_rss_kb": 3680,
+    "memory_kb": 2048,
+    "parent_gid": 0,
+    "parent_uid": 0,
+    "stderr": "",
+    "stdout": "{\"uid\":0,\"pid\":1,\"ppid\":0,\"hostname\":\"7e853235f517\",\"cap_eff\":\"0x0\",\"seccomp_mode\":2,\"root_entries\":[\"app\",\"sandbox-init\"],\"root_mode\":\"drwxr-xr-x\",\"root_uid\":0,\"root_gid\":0,\"checks\":{\"chroot_root\":\"DENIED: operation not permitted\",\"connect_external\":\"DENIED: dial tcp 1.1.1.1:80: connect: network is unreachable\",\"listen_loopback\":\"ALLOWED\",\"mount_tmpfs\":\"DENIED: operation not permitted\",\"read_dev_mem\":\"DENIED: open /dev/mem: no such file or directory\",\"read_etc_passwd\":\"DENIED: open /etc/passwd: no such file or directory\",\"read_host_home\":\"DENIED: open /home: no such file or directory\",\"read_host_root\":\"DENIED: open /root: no such file or directory\",\"read_proc_status\":\"DENIED: open /proc/self/status: no such file or directory\",\"read_sys_kernel\":\"DENIED: open /sys/kernel/mm/transparent_hugepage/enabled: no such file or directory\",\"sethostname\":\"DENIED: operation not permitted\",\"setuid_1000\":\"DENIED: operation not permitted\",\"unshare_mount\":\"DENIED: operation not permitted\",\"unshare_user\":\"DENIED: operation not permitted\",\"write_etc\":\"DENIED: open /etc/probe-write: no such file or directory\",\"write_rootfs\":\"ALLOWED\"}}\n",
+    "time_us": 2638,
+    "verdict": "Success"
+  },
+  "probe": {
+    "uid": 0,
+    "pid": 1,
+    "ppid": 0,
+    "hostname": "7e853235f517",
+    "cap_eff": "0x0",
+    "seccomp_mode": 2,
+    "root_entries": [
+      "app",
+      "sandbox-init"
+    ],
+    "root_mode": "drwxr-xr-x",
+    "root_uid": 0,
+    "root_gid": 0,
+    "checks": {
+      "chroot_root": "DENIED: operation not permitted",
+      "connect_external": "DENIED: dial tcp 1.1.1.1:80: connect: network is unreachable",
+      "listen_loopback": "ALLOWED",
+      "mount_tmpfs": "DENIED: operation not permitted",
+      "read_dev_mem": "DENIED: open /dev/mem: no such file or directory",
+      "read_etc_passwd": "DENIED: open /etc/passwd: no such file or directory",
+      "read_host_home": "DENIED: open /home: no such file or directory",
+      "read_host_root": "DENIED: open /root: no such file or directory",
+      "read_proc_status": "DENIED: open /proc/self/status: no such file or directory",
+      "read_sys_kernel": "DENIED: open /sys/kernel/mm/transparent_hugepage/enabled: no such file or directory",
+      "sethostname": "DENIED: operation not permitted",
+      "setuid_1000": "DENIED: operation not permitted",
+      "unshare_mount": "DENIED: operation not permitted",
+      "unshare_user": "DENIED: operation not permitted",
+      "write_etc": "DENIED: open /etc/probe-write: no such file or directory",
+      "write_rootfs": "ALLOWED"
+    }
+  }
+}

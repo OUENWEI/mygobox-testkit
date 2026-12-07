@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "kernel": "7.0.0-44-generic",
+    "hostname": "2f55e3a46a4e",
+    "cpus": 8,
+    "systems": [
+      "mygobox",
+      "go-sandbox",
+      "isolate",
+      "nsjail"
+    ],
+    "reps": {
+      "startup": 20,
+      "memory": 10,
+      "cpu": 10,
+      "throughput": 6,
+      "io": 10,
+      "limit": 5
+    },
+    "io_size_mb": 32,
+    "started_at": "2026-12-06T10:50:28Z"
+  },
+  "systems": [
+    "mygobox",
+    "go-sandbox",
+    "isolate",
+    "nsjail"
+  ],
+  "unavailable": [
+    {
+      "system": "go-judge",
+      "reason": "go-judge v1.14.2 container init: execve: recvReply send msg: write unixpacket @: sendmsg: bad file descriptor"
+    }
+  ],
+  "means": {
+    "startup": {
+      "mygobox": 4.216954349249136,
+      "go-sandbox": 6.955464101338293,
+      "isolate": 2.140333249553805,
+      "nsjail": 4.503016400485649
+    },
+    "memory": {
+      "mygobox": 4.14453125,
+      "go-sandbox": 8.830859375,
+      "isolate": 2.859375,
+      "nsjail": 8.288671875
+    },
+    "cpu": {
+      "mygobox": 4.910799999999997,
+      "go-sandbox": 7.475800000000001,
+      "isolate": 2.4121999999999986,
+      "nsjail": 4.820599999999996
+    },
+    "throughput": {
+      "mygobox": 130.7113023036835,
+      "go-sandbox": 60.09563387084009,
+      "isolate": 217.70849378967893,
+      "nsjail": 102.65433583369276,
+      "baseline": 694.5325127506012
+    },
+    "io": {
+      "mygobox": 3116.1956305811796,
+      "go-sandbox": 2449.0940485867186,
+      "isolate": 3883.604489253237,
+      "nsjail": 1906.3383992251358,
+      "baseline": 5368.602086821119
+    },
+    "limit": {
+      "mygobox": 1004.6317437998368,
+      "go-sandbox": 1004.8863443997107,
+      "isolate": 1042.1624619993963,
+      "nsjail": 1009.1557937994367
+    }
+  }
+}

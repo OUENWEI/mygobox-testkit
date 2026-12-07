@@ -1,0 +1,11 @@
+.gocache/
+bin/
+data/code_bundle.txt
+results/*.jsonl
+results/*.json
+results/*.csv
+results/*.svg
+results/*.png
+results/*.log
+diagnostics/*.txt
+.dockerconfig/

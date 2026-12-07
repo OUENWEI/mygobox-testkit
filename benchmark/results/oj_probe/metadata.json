@@ -1,0 +1,26 @@
+{
+  "started_at_utc": "2026-12-06T08:38:33.491622781Z",
+  "rounds": 20,
+  "warmup_rounds": 1,
+  "order_policy": "alternating; odd rounds sandbox-first, even rounds baseline-first",
+  "workload": "/sleepwork",
+  "code": "/data/code_bundle.txt",
+  "config": {
+    "cpu_quota": 1,
+    "memory_max_mib": 256,
+    "network": false,
+    "output_limit_kb": 64,
+    "pid_limit": 32,
+    "time_limit_ms": 5000
+  },
+  "kernel": "7.0.0-44-generic",
+  "cpus": 8,
+  "go_version": "go1.27.4",
+  "hostname": "a4e6ca19d6d0",
+  "container_cgroup": "0::/system.slice/docker-a4e6ca19d6d0081fffd2cd133f0b0d60ee0ee205bb6912807a0c646c6b5658c9.scope",
+  "cgroup_mount": "cgroup /sys/fs/cgroup cgroup2 rw,nosuid,nodev,noexec,relatime 0 0",
+  "workload_size_bytes": 2580640,
+  "code_size_bytes": 41802,
+  "driver_size_bytes": 3047584,
+  "binary": "/stackbench"
+}

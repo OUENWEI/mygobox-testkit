@@ -1,0 +1,6 @@
+.gocache/
+results/
+diagnostics/
+scripts/
+.gitignore
+.dockerconfig/
