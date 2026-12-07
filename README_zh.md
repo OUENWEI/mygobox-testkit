@@ -4,7 +4,7 @@
 
 [`mygobox`](https://github.com/OUENWEI/mygobox) 的数据附录和可复现证据。
 
-这**不是通用测试框架**，也不是独立测试产品。它的存在，是让沙盒仓库能够公开数据来源——benchmark 结果、对比矩阵、原始 JSONL、图表、历史测试和报告——而不用把 Docker、Python、第三方二进制或大体积夹具塞进核心库。
+这**不是通用测试框架或托管服务**，而是一个独立版本化的数据/可复现仓库。它的存在，是让核心仓库能够公开数据来源——benchmark 结果、对比矩阵、原始 JSONL、图表、历史测试和报告——而不用把 Docker、Python、第三方二进制或大体积夹具塞进核心库。
 
 原始 JSONL 是事实来源；汇总和图表都由它生成。
 
@@ -32,7 +32,7 @@
 
 ## 最新六项对比
 
-环境：8 vCPU、Linux 7.0、cgroup v2、特权容器、静态 Go 负载。启动/内存/CPU 为额外开销，吞吐/I/O 为吞吐量，限制响应为墙钟。
+环境：8 vCPU、Linux 7.0、cgroup v2、特权容器、静态 Go 负载。本表只包含 cold per-run/daemonless 数据；go-judge warm-service 参照见 `docs/GO_JUDGE_REPORT.md`。启动/内存/CPU 为额外开销，吞吐/I/O 为吞吐量，限制响应为墙钟。
 
 | 测试 | mygobox | go-sandbox | isolate | nsjail | bare baseline |
 |---|---:|---:|---:|---:|---:|

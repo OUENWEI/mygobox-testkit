@@ -4,9 +4,9 @@
 
 Data appendix and reproducible evidence for [`mygobox`](https://github.com/OUENWEI/mygobox).
 
-This is **not a general-purpose testing framework** and not a separate testing
-product. It exists so the sandbox repository can publish the data behind its
-claims — benchmark results, comparison matrices, raw JSONL, charts, historical
+This is **not a general-purpose testing framework or hosted service**. It is an
+independently versioned data/reproducibility repository. It exists so the core
+repository can publish the data behind its claims — benchmark results, comparison matrices, raw JSONL, charts, historical
 runs, and reports — without putting Docker, Python, third-party binaries, or
 large fixtures into the core library.
 
@@ -39,8 +39,9 @@ throughput batches of 20 noops, and 5 limit-response reps.
 ## Latest six-test comparison
 
 Environment: 8 vCPU, Linux 7.0, cgroup v2, privileged container, static Go
-workload. Lower is better for startup, memory, CPU, and limit response; higher
-is better for throughput and I/O.
+workload. This table is cold per-run/daemonless only; the go-judge warm-service
+reference is in `docs/GO_JUDGE_REPORT.md`. Lower is better for startup, memory,
+CPU, and limit response; higher is better for throughput and I/O.
 
 | Test | mygobox | go-sandbox | isolate | nsjail | bare baseline |
 |---|---:|---:|---:|---:|---:|
