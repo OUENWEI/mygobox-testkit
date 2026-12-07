@@ -8,6 +8,11 @@
 
 原始 JSONL 是事实来源；汇总和图表都由它生成。
 
+## 相关项目
+
+- [`mygobox`](https://github.com/OUENWEI/mygobox) — 核心沙盒库。
+- [`mygobox-runner`](https://github.com/OUENWEI/mygobox-runner) — 官方高层 Go API。
+
 - 核心库：[mygobox](https://github.com/OUENWEI/mygobox)
 - 使用说明：[USAGE_zh.md](https://github.com/OUENWEI/mygobox/blob/master/USAGE_zh.md)
 - 依赖 `github.com/OUENWEI/mygobox v0.3.0`。

@@ -13,6 +13,11 @@ large fixtures into the core library.
 The raw JSONL is the source of truth; the summaries and charts are derived from
 it.
 
+## Related projects
+
+- [`mygobox`](https://github.com/OUENWEI/mygobox) — core sandbox library.
+- [`mygobox-runner`](https://github.com/OUENWEI/mygobox-runner) — official high-level Go API.
+
 - Core library: [mygobox](https://github.com/OUENWEI/mygobox)
 - Usage guide: [USAGE.md](https://github.com/OUENWEI/mygobox/blob/master/USAGE.md)
 - The module depends on `github.com/OUENWEI/mygobox v0.3.0`.
